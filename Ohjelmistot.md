@@ -12,6 +12,7 @@ Peruskäyttöjärjestelmänä on **Windows 11 Enterprize** 24H2 koontikäännös
 # Sovellusohjelmat
 
 * VMWare Workstation Pro
+* Microsoft Teams for Education
 * Word
 * Excel
 * PowerPoint
