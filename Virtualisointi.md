@@ -4,7 +4,7 @@ Työasemiin asennettiin virtualisointia varten Microsoft Hyper-V ja VMWare Works
 
 ## Hyper-V
 
-Hyper-V otettiin käyttöön lisäämällä siihen liittyvät Windows ominaisuudet (feature) ohjauspaneelin avulla.
+Hyper-V otettiin käyttöön lisäämällä siihen liittyvät Windows ominaisuudet (feature) ohjauspaneelin avulla: `Control Panel - Programs and Features`
 
 <img width="465" height="299" alt="image" src="https://github.com/user-attachments/assets/d1cc6999-fc71-4dc3-b056-8c67a5210860" />
 
